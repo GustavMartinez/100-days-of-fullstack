@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6{
+    margin: 0;
+}
+
+header{
+    text-align: center;
+    background-color: rgb(80, 56, 41);
+    color: rgb(184, 178, 175);
+}
+
+nav{
+    text-align: center;
+}
+
+ul{
+    margin: auto;
+    list-style: none;
+    width: 800px;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
